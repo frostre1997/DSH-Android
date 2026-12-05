@@ -21,7 +21,7 @@ android {
 
     defaultConfig {
         applicationId = "io.github.jackwener.dsh"
-        minSdk = 29
+        minSdk = 27
         targetSdk = 36
         versionCode = 29
         versionName = "0.3.11"
